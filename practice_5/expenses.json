@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "date": "2025-03-01",
+    "amount_in_kopecks": 12550,
+    "category": "food",
+    "description": "Продукти в АТБ"
+  },
+  {
+    "id": 2,
+    "date": "2025-03-02",
+    "amount_in_kopecks": 3000,
+    "category": "transport",
+    "description": "Проїзд у метро"
+  },
+  {
+    "id": 3,
+    "date": "2025-03-05",
+    "amount_in_kopecks": 45000,
+    "category": "study",
+    "description": "Онлайн-курс Ruby"
+  },
+  {
+    "id": 4,
+    "date": "2025-03-09",
+    "amount_in_kopecks": 25000,
+    "category": "entertainment",
+    "description": "Кіно з друзями"
+  },
+  {
+    "id": 5,
+    "date": "2025-03-12",
+    "amount_in_kopecks": 8999,
+    "category": "other",
+    "description": "Подарунок"
+  },
+  {
+    "id": 6,
+    "date": "2025-04-01",
+    "amount_in_kopecks": 15075,
+    "category": "food",
+    "description": "Обід у кафе"
+  },
+  {
+    "id": 7,
+    "date": "2025-03-01",
+    "amount_in_kopecks": 12550,
+    "category": "food",
+    "description": "Продукти в АТБ"
+  },
+  {
+    "id": 8,
+    "date": "2025-03-02",
+    "amount_in_kopecks": 3000,
+    "category": "transport",
+    "description": "Проїзд у метро"
+  },
+  {
+    "id": 9,
+    "date": "2025-03-05",
+    "amount_in_kopecks": 45000,
+    "category": "study",
+    "description": "Онлайн-курс Ruby"
+  },
+  {
+    "id": 10,
+    "date": "2025-03-09",
+    "amount_in_kopecks": 25000,
+    "category": "entertainment",
+    "description": "Кіно з друзями"
+  },
+  {
+    "id": 11,
+    "date": "2025-03-12",
+    "amount_in_kopecks": 8999,
+    "category": "other",
+    "description": "Подарунок"
+  },
+  {
+    "id": 12,
+    "date": "2025-04-01",
+    "amount_in_kopecks": 15075,
+    "category": "food",
+    "description": "Обід у кафе"
+  }
+]

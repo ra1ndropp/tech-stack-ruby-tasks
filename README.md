@@ -22,6 +22,8 @@
 | 1 | Вгадай число, Камінь-ножиці-папір, Статистика слів | Виконано | [practice_1](./practice_1) |
 | 2 | Пиріг із родзинками | Виконано | [practice_2](./practice_2) |
 | 3 | Судоку | Виконано | [practice_3](./practice_3) |
+| 4 | Морський бій | Виконано | [practice_4](./practice_4/battleship) |
+| 5 | Облік витрат | Виконано | [practice_5](./practice_5) |
 
 Позначення статусів:
 
@@ -46,9 +48,19 @@ tech-stack-ruby-tasks/
 ├── practice_2/
 │   ├── README.md
 │   └── cut_cake.rb
-└── practice_3/
+├── practice_3/
+│   ├── README.md
+│   └── sudoku.rb
+├── practice_4/
+│   └── battleship/
+│       ├── README.md
+│       ├── main.rb
+│       └── lib/
+│           └── ...          (класи гри, див. README роботи)
+└── practice_5/
     ├── README.md
-    └── sudoku.rb
+    ├── expense_tracker.rb
+    └── expenses.json
 ```
 
 Директорії називаються послідовно: `practice_1`, `practice_2`, `practice_3` тощо.
@@ -66,12 +78,17 @@ ruby --version
 Приклад запуску:
 
 ```bash
-cd practice_3
-ruby sudoku.rb
+cd practice_5
+ruby expense_tracker.rb
 ```
 
-Якщо конкретна робота має інший спосіб запуску, це вказано в її директорії.
+Якщо конкретна робота має інший спосіб запуску, це вказано в її директорії. Наприклад, «Морський бій» запускається з вкладеної папки:
+
+```bash
+cd practice_4/battleship
+ruby main.rb
+```
 
 ---
 
-**Останнє оновлення:** 20.10.2026
+**Останнє оновлення:** 17.11.2026

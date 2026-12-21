@@ -24,6 +24,8 @@
 | 3 | Судоку | Виконано | [practice_3](./practice_3) |
 | 4 | Морський бій | Виконано | [practice_4](./practice_4/battleship) |
 | 5 | Облік витрат | Виконано | [practice_5](./practice_5) |
+| 6 | Аналіз даних про студентів | Виконано | [practice_6](./practice_6) |
+| 7 | Шина подій, сервіс замовлень і перевірка даних користувача | Виконано | [practice_7](./practice_7) |
 
 Позначення статусів:
 
@@ -57,10 +59,26 @@ tech-stack-ruby-tasks/
 │       ├── main.rb
 │       └── lib/
 │           └── ...          (класи гри, див. README роботи)
-└── practice_5/
-    ├── README.md
-    ├── expense_tracker.rb
-    └── expenses.json
+├── practice_5/
+│   ├── README.md
+│   ├── expense_tracker.rb
+│   └── expenses.json
+├── practice_6/
+│   ├── README.md
+│   ├── student_analytics.rb
+│   └── students.csv
+├── practice_7/
+│   ├── README.md
+│   ├── event_bus.rb
+│   ├── orders_service.rb
+│   └── user_validation.rb
+├── presentation/
+│   ├── Factory_Method.pdf
+│   └── factory_method.rb
+└── test/
+    ├── data/
+    ├── output/
+    └── report.rb
 ```
 
 Директорії називаються послідовно: `practice_1`, `practice_2`, `practice_3` тощо.
@@ -91,4 +109,4 @@ ruby main.rb
 
 ---
 
-**Останнє оновлення:** 17.11.2026
+**Останнє оновлення:** 21.12.2026

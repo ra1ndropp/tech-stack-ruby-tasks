@@ -84,11 +84,16 @@ class Sudoku
 
   LEVEL_NAMES = { 1 => 'легкий', 2 => 'середній', 3 => 'складний' }.freeze
 
-  def initialize(size, level)
+  def initialize(size, level, randomize: false)
     @size = size
     @box = Math.sqrt(size).to_i
     @solution = SOLUTIONS[size].map(&:dup)
     @grid = PUZZLES[size][level].map(&:dup)
+    if randomize
+      digits = [0] + (1..size).to_a.shuffle
+      @grid.each { |row| row.map! { |value| digits[value] } }
+      @solution.each { |row| row.map! { |value| digits[value] } }
+    end
     @fixed = @grid.map { |row| row.map { |v| v != 0 } }
     @history = []
     @moves = 0
@@ -275,6 +280,9 @@ def ask(prompt, valid)
   end
 end
 
-size = ask('Оберіть розмір поля: 4 - (4x4, блоки 2x2), 9 - (9x9, блоки 3x3)', [4, 9])
-level = ask('Оберіть рівень складності: 1 - легкий, 2 - середній, 3 - складний', [1, 2, 3])
-Sudoku.new(size, level).play
+box_size = ask("Оберіть розмір блоків\n2 — блоки 2×2, поле 4×4\n3 — блоки 3×3, поле 9×9", [2, 3])
+size = box_size**2
+choice = ask("Оберіть поле\n1 — легкий рівень\n2 — середній рівень\n3 — складний рівень\n4 — випадкове поле", [1, 2, 3, 4])
+randomize = choice == 4
+level = randomize ? Sudoku::PUZZLES[size].keys.sample : choice
+Sudoku.new(size, level, randomize: randomize).play
